@@ -11,4 +11,4 @@ Torchlight Mobile là tựa game mobile free-to-play, đồ họa 2.5D cùng gó
 
 
 
-**Theo :**[http://ongame.in/](http://ongame.in/)
+**Theo : **[http://ongame.in/](http://ongame.in/)
