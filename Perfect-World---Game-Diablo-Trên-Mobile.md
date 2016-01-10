@@ -1,0 +1,14 @@
+**Perfect World** hiện là nhà phát hành DOTA 2 ở Trung Quốc và cũng là nhà phát hành tựa game hành động đỉnh PANZAR của nhà phát triển Panzar Studio và họ đang có tham vọng muốn mở rộng lĩnh vực esports trong tương lai. Do đó, trong thời gian tới Perfect World sẽ thăm dò thị trường và chờ đợi thời điểm thích hợp để cho ra mắt một tựa game MOBA trên di động.
+
+![](https://lh3.googleusercontent.com/RKVxaFViV_Wge9NF5HdcFSg5pzHXVh3vop_1n8fQNEn89Ommq0zBKrP9wH7plVt8fB4MaZO0nTLVVKmB1h0pcUvPVLHogBvVqZxjSXTRfed_O3Qy_WnZqsXlykANeIzrkBcIw3NQG2MlZFjPwxhvYLTrOdzszQqdZ1nysDaRGNrCeS0EB-mJNh96mntUQo7ObumcLHvB2ILvFMS1cA266WfM4Iq379jlxGW9ywaLSltvj5FrG_7m0-qj8T2slCKatKeyMg2hvNdK3iSdntjuL6pyUXDf4ww57019JsLhGVKYMY5l6kAcjvbunIgC35A3w2na0XNcMdE7XPfQCgtuGaIWheiVTSE06h_L3MdIV0oXRNVxdHY73z-eBBtdbRPP9oojDFLOd1e69iBQjHaKuWMth1KNDMpUaztkvKIarIpoPYQh-ze6fq3OOn7xCQm_3kgUxLxAR4EDb3OxrAw5YaAiEjszK8ROKRMOGgXfBVyJ7ZHdq0tcy3qqLI6OCeSULv1Zmj6GilLyZR2lPwDXQLV_gixVWvpsVyFGtojQp7mozrrkfhB1j5_1sfzzbhI15Hy2=w754-h447-no)
+
+Torchlight Mobile là tựa game mobile free-to-play, đồ họa 2.5D cùng góc nhìn thứ 3 từ trên xuống, là“bản sao” khá hoàn hảo của huyền thoại Diablo trên nền tảng di động. Không hoành tráng như tựa game của Blizzard nhưng Torchlight vẫn có những nét độc đáo riêng như cốt truyện phi tuyến tính, khả năng mod game rất đa dạng.
+
+![](https://lh3.googleusercontent.com/70csoIBJK0U8vOLMjs1gPCRH3_soOI8UF1HVRwpm_o0gtCVvR2og-nktY0rpsTLd2ShJD2SD2V34EM8YXW_X5zTPN7KSAqtpeOABzP3OnpaaGDOkRTopSn2QTeuNLDnAp7bfE9bdYq5Gfz_DSwpEnDtkYss2Jsa4DGRDDxEuAfKqI5rIt7BFAfMliGdA5B32z1kLs0jgb7g-BlPd2Eyr-E0Uo840T8Asir0OB6oUHw0KpXnwwIwKDvbKNQuVU-Zl9UJRP5PKhFcIFnLQWez1WFp1uHMke7psdprV3jw9jbiDHzGNAhMBCMmqZGX3YKq7wjq0yVcUbGXWhrz__CsbYIBxBllsqEvHnO9UvygJF9aTu6mkbrk_65EdMDoFimTTAI8ghDJyE-4lAcYFm0qFNEC8WGwzF3qZYffw4lHVXkecWMycmz22hgJMjuc5cUVqHcPKz4O_Pwml5huLesuzjFFvtFML9Ii3WMR0nT5KLU54x6Ib9dRZqF2ieun_8uGTvW0nCxFCIf7luPxe4BJ0M3_fszVro3Ot1u2RohYIsAiurCVgTIWZLMoGK02nCRWeyLEB=w640-h427-no)
+
+![](https://lh3.googleusercontent.com/V_3HuMfQ1LQqjSksal7kO8YzacsDb6RPbqI4czmv-iDjj5ca593OQMSE_CpZ-g7x5rGF7x_Jvln2GhCXA3NHyulQkQ3ClvfSBRDqlQ3OPLrTKPYMpmK9RekqE3VVGywLY56jmxpF-ToXct9jeT_nYGzoEiBu_DrDUkH0c1FBsRNcfLM9OT9HWchI_loe6HHPRqMTRQhhNu6lvs1NwYPGPm3uy6uYG7LkIrGbL90tKvDvFC7dD3qiRbdmTH1znRYBCxDCb4yAe7JGt2t9umvpmxKTfKdu_IlINxTa90UCU9bv4LI3ghfNEb6tpd2azP_f7LcYHrkNBeOois4KUDY8tNxxPJT69BbOeYciyebpuDDTfRSgXBRm2874AOYtXH6i4NY9qRW-2B9kfOfqgrNYs53a7x1Axv4JjISk8qBBlnz3YnrEwuXd7GNrwn47Z_NOTOjeHRlrbVLcwxFf6vAo_KIwVEy3uCqfBhgiprl5I242-sBIejrrQDqrwlYl3ZisIDBPRWjZxJRxm9CC5YO1JIPkinlXVGpNfluJdDFA1Mga_mPwk7JUB3IZlu7-ASBNJSo9=w640-h360-no)
+
+
+
+
+**Theo :**[http://ongame.in/](http://ongame.in/)****
