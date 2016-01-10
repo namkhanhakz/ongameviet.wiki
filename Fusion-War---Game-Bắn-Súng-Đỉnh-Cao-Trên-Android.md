@@ -1,0 +1,24 @@
+**Fusion War** là tựa game bắn súng hàng đầu trên di động được nghiên cứu và phát triển bởi ông lớn Tencent và được phát hành bởi công ty 37 Games.Bối cảnh trong Fusion War đưa người chơi đến với tương lai năm 2020, một thế giới đang đứng trước thảm họa diệt vong khi xuất hiện loại virus chết người cướp đi sinh mạng gần nửa dân số. 10 năm sau đó, cả thế giới đang rất hy vọng và trông chờ vào loại vacxin có thể ngăn chặn dịch bệnh này đến từ Pi Corp.
+
+![](https://lh3.googleusercontent.com/-1qyHb_Kz8qanCqNtk5ZFQJWmHgxjyY_O7q_5ClISKUOja0iWRyPQ5Mj0ZgvgBdwA2_vtHpnISNtHVxC-1M5HD2GDFwgLztuH27bKqjK02eO65cLzTEC6j0siTO19cJ9JEWP5tVg7yKwlkl3vZQZwXAFsx83e-OfllEV1TSXyRz-WCYbFSlISY9g7ohHnz3lvMMUP5up2VpVi3mpER8vU7B9D1kiuYPOBkWh3Gg_zmJb9MGlsf0OmPgmbGLGDctbVFxXO8JBHz5zu_AFZyjqTINMhyg5V_pBNjEIwFsj3zY402l70hsNjyP5gnl9mtqN7ZV5_c7e2zghiSGaADgn6wdntgvHhb_ckz92pLokF8jdFHktpNIeNrwmxFt1sTfkylrdO0rjmcZe7fzy3B6f1JpK6StVi9WiCzOs9y9bSJJq5kip2Vunn1Pu8pcW4Mhfup32Cu1mY1x2bKRk57hM7g602pbA7zVTTP3ldqjw3f9xyEAIynplCAiy9SgXd_2tnZHAvVY7D6H67NhC7TkM_kMakJ7Du-iWCSE9yCARFWnPgMXGATlr3wnhgVL07T7PVogU=w640-h360-no)
+
+Tuy nhiên, với sự lớn mạnh của mình, Pi Corp lại âm mưu thâu tóm cả thế giới. Chính vì vậy mà một tổ chức độc lập mang tên Titan nổi dậy quyết tâm chặn đứng âm mưu này của Pi Corp.
+
+![](https://lh3.googleusercontent.com/_OVRdzQ-O9lYOOU-oUUm69nMJfdicJ52GG2PXMVU4_e5udzH2n9TzQAqWGwzPNG9ytDoVqiz65DCekqOFS9zdiqKqY8T9zv6tX3PMOiZCyotNcl4YR92gvo1LEaUc4KJZk7h5kgGPN_EbASEgYOl6dRAWJyBwkg8vDsBETWcg5WAMP7FvoHaYk1ThVxG2Sah79gGkXCiKt9jUY03O6hougf_TTlwuqO71bwnynO-VNvhXXX8skpi5Ps5eDfwTW3nubW5dfAXkCcNYs4xRFBRUpj8VkMAtiyEkQJGU0KOuRPdtkEZeS3Hzb9hUI8L2It7UB9-rChgBTLli6id-8d3hnhWJQv4Xk7J8XfwUcEL9Fpu_Vxv-XGJ8sk9hknUJllBDAPwXzU8e2VGxeMoN6hpAHicFB6GVZODJ_y8XLMu0HV9Cj2GrN7_AN4sXI_zdI_BueNpdNZJ9cEfB_hnJ70LDanhrtNABg_7k3JYSIkmZk4RTQ0s2yIdSheJvExlpK9gl3Z2if66BKhdSHdJR2avkLWH_swiq-g0Ulqu1M-sRFJELahfqnUORepK85qcDSe58pXX=w640-h360-no)
+
+Tham gia vào Fusion War, người chơi sẽ nhập vai những chiến binh của tổ chức Titan để chiến đấu lập lại trật tự hòa bình cho thế giới. Các loại vũ khí phổ biến trong game như: Súng trường, súng bắn tỉa, lựu đạn… Khi chiến đấu bạn cũng có thể chuyển đổi qua lại giữa súng trường và bắn tỉa để tiêu diệt máy bay khổng lồ hay các con boss khó nhằn trong game.
+
+![](https://lh3.googleusercontent.com/mp20PPM_Z-4hhZ_TPrvUyZC2Oi2LtbhApPbdsH63zsZLbaTszPG0eEBN2cnJzHvq5eD_TmpgOhBDvjEVDhxYMzaGFUuwvv8S7XpYOAGPEVoYdKu35y33557tODTumO6Icy7309UHkWrJc1oyV7Y4rG-pzYuBTDrXWGbLiXEqRumvcIRHkiUZzfsqgCvlxCLcyfw8wHqY9uE1I3aYAfb11QJ8hAo0zg81NvLLj9_waZjCPC1WRf2zoiDk_QhpMUuxHSMlz_1tqYxfcq45O08Av2A2I6CLCBBwm2hv8o2LOtv2aZ0rpHjxo6NC6xbGsKaZ1H5uAtF9XVBanWugh8yTGEHtZlotMM_oUl7dx7Fa6Q1l-OETMw_oDeL3VOShEAA_FerLZA8sCDpDt55pefB1w05yRQrtkps_S7z31XMfAk9pty1N6z6X0qqkK8lxpyacCSBrMjj17gzLQPs8EcpDk-mZkOC4JPpYYSKZqMpyLTt2pGJqJMQMsIkouZwzGM_orVY6u9TRGwqKscZ0xdGIILtPwwNVzmyTKbG0x_KTCyzYcYfwpKEA0lIWX7W7PoO_OJOV=w640-h326-no)
+
+![](https://lh3.googleusercontent.com/IX3YPVcUy4T5jJQshWyUpxp2mrRB2SHPZObDrbCMzmPbalyUUtQRS4ZIjEh3aU9FTxGcCMLihUiEOXcef32LiHLq-2-RbjMZ8OFCoxsXSTaixMUNJX40fvS_YHVIRIYYvMi9m2ed7l7Ybw1c4qpoy23UEbTq2sOivMvUxNiblkpWCNp1D8TeC9dlIsKICPALDsi1kF0CcEUG43szxWCInYFvw6eDKLth458aZoxSMhEf7Zpuwp106o455rbUycjQQRC4J2Q8QNqujJ1ZrMBiQ4Jv4i6XSb3Qt-FdypcQ6YiQl3c0Kh8nDPXKHRC_okYz6BdFe5yiKjfxSFXuCohNzlZq-QMTmewfoA-uP62imNLlZjSQ0JmD1Zw3rCOQQNYt-HTd3O8aFJN7qIlm3RciQKplFiguAt5wMBvJ9i9k4KPOLAoQfsmrnOrujqQeWSgPKegqWb0ZYu7Z-YQOEMKQXzDrATW25_lUhkX0iG0ausfpIPMQRb8ru6au7HxzFlROf99ggDhtUlUBnRhuPCRIep3Eon1pWgrMK7BGNkjmMI5V2_K7j5QVuVUIR9ItidnHJCGv=w640-h360-no)
+
+Fusion War là game bắn súng góc nhìn thứ 3, tiết tấu nhanh, PvP 5v5, nhân vật trong game khá phong phú. Người chơi cũng có thể nâng cấp áo giáp, các loại vũ khí, đạn, và còn nhận được sự trợ giúp từ đồng đội để gia tăng sức mạnh chiến đấu trên chiến trường. 
+
+![](https://lh3.googleusercontent.com/9XDrfNrdm4IQZ-kLf6L0Wjvl2JAJj9w91aMKh80ElKd3SaBWpNhCiWeIr-fxqCBxDHXgTWHNPwwfaixO78yfgb60pSUlCIX50CTBBRzKe0VIyY0fHzaeOXfUese2brB5185pa7o7JED_3NFpmV3-N7v3zGpndTZzg2PiZiADRmm_TRtxrOfTesyKtfpdLU6_xso_G95F1DHdCHOW_3eStpoTWpW3pGGu-koPK-Ug7y495pCbkBzjENSw2Py6V30ZRCtUKd1HADTJPMccgIuUZM-IWABE3BRFDtBiKOLQw4l0CFz9yCPoaA7mC2bvfZM56OIMVn6JwyngBEYzCDKSIZMZ84W8xV4n6eBFiQLiNwZ8NjQWNq3dbo8J7FomMHCHsVQqwRCO5corgmkPSvmtumMf1agdNtjIsPgWFHGLALmoEIZiGgloB6LNl4vrV4GE1oI9gGtBHdZGaJRiR2oWYUL4nFX1n6dpO7kksp4WQ--D6XH5IjfLZmH3z0_dk-pGu5gDYKQfltlIX3VP9h_hW_hgFcIOQfqlqiJjHIjrTkg-0QfPMgsJL99eF5c1ySGE3QZ2=w640-h360-no)
+
+
+
+
+
+
+**Nguồn :** [http://ongame.in/](http://ongame.in/)
