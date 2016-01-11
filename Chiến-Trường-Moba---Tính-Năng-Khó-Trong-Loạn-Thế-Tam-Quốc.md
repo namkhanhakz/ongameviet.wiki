@@ -1,0 +1,26 @@
+Lối chơi MOBA quen thuộc đã được biến đổi đầy sáng tạo trong Loạn Thế Tam Quốc, mang đến cho game thủ những trải nghiệm hoàn toàn mới mẻ. MOBA từ lâu đã trở thành “món ăn tinh thần” không thể thiếu và nhận được sự yêu thích của nhiều người chơi không chỉ tại Việt Nam mà còn trên toàn thế giới bởi tạo ra sự liên kết giữa các thành viên.
+
+![](https://lh3.googleusercontent.com/rmYTKyeekU3d1GAiG8UtKZcB_h7cOfN3S44dtN16wLh1TWubbFG1r1FGeoZZ4DW8rJ9wpEpOfIEniOaQiKxkmdVLTy-4huNX--QJSuZaXm3mzDsyQR238EKsGvq6mAHiOfBzjRl6hO-w44nwjNhxC90bGkOXSCQqiZY5dYmTlF5jmuTJuuYNGfSvruRJtRwWUHD2VaHrJJI_pyRfGpspzJW6rob8l5cb632jyzwnGCeTExIf_cPzMEnvqDgFv0rZ1VKHG4ItdQ82YFKV8q2fuoJCcah4WNLLIh3i-PcMRs5Ue6L5KYGOjmElmNXX_YpE2JGWCPYLkBfVc4Meum1G2QJ3kaOy5jxh-W5lffIomCToPv6Vaf8gFm_tVsbGMquKbcpjVRGBcWKZHCF1CSJ9FkXbzafDhTyCk3NeuSWp0cfotROV4xRaHwDg64s_OPufvkYgcKDW26jQsU95yBst2MGnYuT8m4WjL3ocFQI62LD8KgQA4bqDd_8h9wtKMYCQAS8lmcIUA5ZTxzpXHmFMrT3_DgVcu-shZepOSNXZqQWwsZP6pvNfv7PIV2VetSzJRDKL=w800-h450-no)
+
+Bắt đầu từ cấp độ 22, Loạn Thế Tam Quốc sẽ mở ra Quan Độ Chi Chiến – một đấu trường hoàn toàn mới mà game thủ sẽ không thể nào bắt gặp ở các tựa game mobile khác.
+
+![](https://lh3.googleusercontent.com/WRpa_M4o_16CQxmyND8KSmoPZs-gCOAerDX3q7-1A9f_IvgXRtBfEUfXkKxPCLgwmNLxwllgxXlSZQzNICXeFL-1xP_oFPqhLjaPlw7rg2YHy9anohOqO0xlz8lIqCvpH7qFf12JRJomr-354GJZL439CH0kmDS8cwiwLFb0-z2gmwRF5hP-RtIt0QvkKJl3yA7KcPC6FPI9VUpWnS4swyn7Ml9klu70oXoC9EEP1PskQilqYxy1aKhaAFDjr8H0g_5jCYm0E82SAwOQsB3dGALki2njebYkr308sBE6Tgu7YulFrXD0O2dhMDYospATmtNsYuWdApscoqO6XR5Q-5r3xEbCLZlevu0WPTE4_F3hGgLRn2r03yiOSRZuD2FOAvTUbzgg9dQS5W50G6OGoSd7UV7GthoxlUNiYVpS1VCb68RDFONkYqQhNVXwre8JF-48x46alcIkOjByEMs0OjVV41wmcgiRfacZVQa1MXG_PBXPvQzUQQxUgJvHvR8qPdHXNmsQkVcGzh_GNRY873t97Sv4uGpSuptN0rrfw8LWs5NItZHpiN-DHmYq3m-EcsZZ=w750-h445-no)
+
+Lối chơi MOBA sẽ gồm 3 loại là: Đấu đơn với máy 3vs3, và đấu đội 1vs1, 3vs3. Tương tự với bản đồ thi đấu Vực Gió Hú của Liên Minh Huyền Thoại, Quan Độ Chi Chiến là chiến trường chỉ với một đường duy nhất.
+
+![](https://lh3.googleusercontent.com/e_l5kj9DDmsmrLI4KzLoGgjO4sSsx42OO8pNSE25bb0tyNaSdKSRDXtBESpReaOIf6Zp07ncTTn3HGxDASYDPst239q1XzneW2Mi0_fXTZEw7kYhjYpou2D5Al330UTKNBOGTxx-NYEFOFM0xbTzrbe9VSnrrwIaQ5R428eidWrErdZi-DREoFazuc1XLMioFyxXdQfzO_MYSMzQJ-XG5rlDIt7-3Dn9clJXWuEGjmY-uMNYWPh5KhzNpjFtD0GPGEp_04-3fhoZe-7VNXdJ20mgQ5vlMk5GJGjkb3daNwFlybDwHNfECwrvQCvRzAKr83JRhVPIf-yDERUo7VfaYXRzVWMT6rq2zhZlI-4MwqGqIG9d5ROuY7einKq9ht8cqLIUKjDl03TDiFeR-TGI3-1M98M7Lu-BGd7KB3vyKnHzdYwAd28c0Urdat08ElRY70Q1fytMziWLvkpBSp7Y3oLQgG1NzDPmPJ-GXQEaycfjnH8eCON8muC2xvhZT2UcvmZ3otvwDoxsQtjCYm1Q-HdUJJK8gHM-tIWgl3gpS-k7yxUJ5IfAmCgGVFt4LqeTmC6M=w800-h448-no)
+
+Trong quá trình chiến đấu, game thủ sẽ phải đánh hạ tướng địch hoặc quái để ghi điểm trưởng thành. Điểm trưởng thành càng cao, chỉ số sức mạnh sẽ càng tăng. Đội nào phá hủy được đại bản doanh của địch trước sẽ là đội dành chiến thắng. 
+
+![](https://lh3.googleusercontent.com/ERqnAGp165Sk7szvnceBu2M_nhWqNh9vmtekRitUoE7Gdn7Lo_LndSg6wXbOOAjAcDyc82pYBdSeQ3ddm82SHn_a7shvnbrxDYS53g0-pe5YRwkoBBEGeeV8yh3yghOwNn4jqSKEd7zaQyGM_zFa3-w1_7L5-wn6UHTdIcaPbrkedZQLFqLU6mRI99RlZMRuHbwTqKPIHGeKOIIfr4EuuTlkarYLoQR6Ce6SPrBHtjfpcVxq4I52ILY88Q5LN-GU_BFV8khsHKOdC2e2nd1KECWQhN70jCf4CGjkh_ejfB16uJiyngXEIButcdre2-pNcgXr6ceTyP4GfY0gZckVvHVct8ms9-TPDJZzWpeHjQpMy-fwzkTNJ3B6Om6tVQKOBKIz1KB0GfAuyatx3cMu4QYXSOwnKq1VNDFlL3hI91mRqmLLbJv-dG6A7LvliBHJiFrM-px6Pz2n23Qr7ANrWepyKB8nbTzcqFMtXGhVFKdD-DaVBFBUK00by2p7iez7gYOmMGf-dDq1ftS9vXBJ5th3AHzSodPVt-JWo7ZMylkMnUcSZRyuNPI-qyZo5hidJPpj=w800-h345-no)
+
+Nếu như với các tựa game MOBA trên PC khác, chỉ phân định thắng thua là sẽ kết thúc game thì với Loạn Thế Tam Quốc, cảm giác chiến thắng sẽ càng tăng lên gấp bội bởi các phần thưởng từ hệ thống.
+
+![](https://lh3.googleusercontent.com/wrPpw1877VOS-TfoUFS_spJ0ZL5tOa1fKne4cIDHr12nO4w5HsjLRUrmzTui5JaeNH8NP36by3O0DdPyB5QUYW-ZcmEWKQH2YgphlReDemKp1oIOUbs49abOXK27qQLzxy2xYYZgIDuMYpzqznfmTDxLD1Won0CbsO1omveOQ-s6S9NYfAWCu-pTcVcgeO7auNJGW3uAULZGQl-RQZpWhkigiGIkUygj4VsjW0qLg9lCRjN6yc8u9BmkipVShbp9x2aLG5wl_jw7uYpmvokDo0q6sSNW4H3ZY3v753TF8GHIDkHMcZIHNPK43xap6uXNPQZwJWIGpLekPVtjS-fRoJaXLTFZvAX0TEigo1LAhcTLuU4BQiVZ7Z70TyVG83YhPfbfJR2Eo7oWaTYOtQuHzQB5pFubSBJWAdFXJK31odbixX8PBtnME4ugG2bLhuZ0BBzqUFqbsdC7IlbVzjq_UBU-H2UYX_GICsW0AlLOxlrKcg9Kvah5RTC-k-BWddxQdjJB5AsZtNaxx_c138XBD2D723NfsJpenryE9x3acipAIBWVEQiQvSf--MJ3pJzgbb4c=w800-h452-no)
+
+![](https://lh3.googleusercontent.com/uu830XLB_MHCVMZHlvCQ7fskFIxsBtSpktAZ1OqZTtnticLBm5naeZtggizijgu1JmZUjMC9EkBNqx2uG4n6ppSRQTEF06ARry_3a4rk9gBHNLx7xEUlqceVEsmpAKt4qhhwSR8n9XadtQhTZ6a2lE-IQS-EM9u4uYshTfy5-TohEXj0y0TjICMeYK5GT1ldsG8EgNjP68dWmikEXSJQf4O363HDJDm7HPgThptOBAlMOX4_8drN8a7fRka5xP1ynKCs_ucZ6j1TewmUhSwK73FFNwM5YYc5PNF2MFK2jpj39cX2D7i5YA9R4KD_RevDyjE8SwK-MBK32wS9GC_qJrFSzi7-tPr80u9lcRqcuD2WZd_H7wMSPiHmQNdzMSax9dgF6N6--vbxBYXID-NzFmcuNS2u4djSaza3766ucFCSwwzucjBG6sR-sGtuV6bxvWioSDYIsZ_CEVR5Xqh0v2vbYS0b_xKVGztWMHrNf7g7dqfiyf70lLEk5a9Dc_z2pQAwHNaZXfx4mdFz4XfOxE5BEULA08uPTL3_Kpe1g6ZZhud-ynMMbVuwHZqj1A-LDkim=w800-h456-no)
+
+
+
+
+**Nguồn :** [http://ongame.in/](http://ongame.in/)
