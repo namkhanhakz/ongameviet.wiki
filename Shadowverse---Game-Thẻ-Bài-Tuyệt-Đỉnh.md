@@ -1,0 +1,20 @@
+Sau thành công từ tựa game mobile khá nổi tiếng Rage of Bahamut, hãng phát triển game Nhật Bản Cygames vừa công bố một sản phẩm TCG mới gọi là Shadowverse. Được biết, Shadowverse gần giống với tựa game khá phổ biến Hearthstone: Heroes of Warcraft của Blizzard, đã được phát hành ở Nhật vào tháng 10/2015 nhưng không có ngôn ngữ bản địa nên tựa game này khó thành công tại thị trường nước này. 
+
+![](https://lh3.googleusercontent.com/_UNabCJ8jWPfokyHjH841X54r2ZH_fYNWH-1brYuKuBCcjxiYX-tu4fibyFPeBWFUYhAtnnIKiqXlb5M-okxb20eUcFxKp8161tcDI7UdxA2KB-2duKqfMXchR6nsBUDqpI3AIMB1McdJYGncDs5D7xw8sOkRKaxr2jqMsGXXXvSsQ2zVKlV63F1dJSfrtBPlKlUIp5EYgFXVKOjHgSZmaG3QIqAAnkooK_VWmyt8w0FaBVZRtfc5qOK7Pr_-ZRgnqKBLM3MaZb17dkIeL-PIxjw5YSrmigd7T12EWoXwFbOJA5xrOexT4k3fHWximKKaARoVG6WOOSbKSQVv6n2J7kpSUvku9HXaKQQUgnqttgvm4Y4tzytKaC0biPekMOgjlT0pWqzvaRXQSdHm-a37Ec4-mCuexLlOhHlebU0mPf3IxP6pFOnc_Wrdx8krLR_9ctddAnjYvjjpySP9n96ne1Qehpc2YDbpTkgCd3Y3eFOKLr3ZzqI-E1bBlqGDF9xqT6Cxo8v3yLDX4P3NrTDANRMmEU-rIXr848_w3kVqyC3dc1OuxxFBNCu-6eXzarR0jiz=w640-h349-no)
+
+Tương tự như  Hearthstone: Heroes of Warcraft nhiệm vụ chủ yếu trong Shadowverse là tấn công nhân vật của đối thủ cho đến khi sức mạnh của họ tụt xuống mức 0. Khi ra mắt, Shadowverse có 7 lớp nhân vật chính và hơn 400 thẻ bài cho người chơi thoải mải lựa chọn và trải nghiệm game theo phong cách của mình. Hơn thế nữa game cũng cung cấp tính năng nâng cấp thẻ cho người chơi trong các trận chiến. 
+
+Cygames đang lên kế hoạch ra mắt game mobile Shadowverse vào đầu năm 2016 cho các thiết bị chạy Android lẫn iPhone. Và tất nhiên phiên bản tiếng Anh cũng sẽ ra mắt sau đó để người chơi dễ dàng tiếp cận.
+
+![](https://lh3.googleusercontent.com/queR_CrwVnuYMNthgc-2rAQeK-cSlGnkxwANAq33SBQKYopFMwGHR2Wtt21HZeSnPkjvxfjNxhex41VYkc021WuKE0swEiEG6jcrqsToPPlVdW1Ocac2S5GNuluaa5K-kH_mhOTvXlvTO2elKsnAWIJM3rHB3lb8sEGHk532weXW-TqFVJmUzgbW_wrJBJMhkQ8kxwsmo0QTXy5iqMT49dkIKuxLNy7itg4uQbjXn7re0xpZF63SD82Im0FZbkvAW7o3m67RJHagpiC4qQqXuKoLBDR2eaosEKOfRw3iNcspCiXbPDkjE00-QC8reu6igUn6gYm9VP6LLVS0sM9ga9hNZcg1-C7dmOAA_ipHkxiKywpgnTR6IMNkOBt1hA-sm9crYEJkyght98ZOD2S0u6kFuoEyKXC5wi9TepcXSwfsl1jnDEuSl-zD1-RVz7RyEm3GMctAi629bdLqKUzd_56JdUixf4uu6wz15i0PTN5jyV4hCGpz0GzNkj-RkuUCENeHt7B11KWiDyB7g4wW_Zf00yrtihZFljWnAWzltYGE9D0fSUsGcPUeGPgqWvxfMnix=w640-h359-no)
+
+![](https://lh3.googleusercontent.com/_sv46omzPr6xMqOq2vBYdgW67snYQbHUzi_Ky2v3BHTAaPKqVkD3aDCFT-vJ3l1Y5vAdTV0mdFa1UYia90WNjp9H6PWyo7H6JWXzG2icn7IO54rGskkeCrTwpvfwRrlV7KXZYYS4Br7m01UBFEfiqnLESo4_CJiZQEF_kyKufKA_njqiIWIJT1TH_pYq-Jiv7YpB1txDJt9iwC4pPPbnrA6q7l4jHVh4xFZf2Qwlrhx4Xyn78VKSIEQEIMxJC1i6R2KUBQnp7_ynH2fdFT2o-srYt3HStSr364l9FLtwPr7dM2JPtMZRRg5xmtV1MP7ypRhjQDerTOOV_bpoyWkPP0lyzyAinAZzwaIOpYIgILsjLHnGb777d-AUmc4sUY5Ov7dFf2KIBi6LhrYVWnV5-nIPk_yGPu6TUZStVsmfSCyad4nx5mxl1TYeJiELUc2YSJTUbpwxDTrB_v5OO_KTjoibmwBuIYuGNbi8EufHXqtEgYB5nlLCQPRKf2rHXIRDwrYakc4QtbQm_Wu-HetDmhNYhha5syunF852e4XXTgAMfjoXWeuCNvkFmPTEvYttV47i=w640-h359-no)
+
+![](https://lh3.googleusercontent.com/20xinQ8XJZrkFO09QMJhF11qFDJkhqKtUQjPrA8fNxFD_IpOdaqC61I8HFXiuhQXejvBnJS7NamQRx_POaiJTA5Ez02ZjrjZSjUHIdDKEw4I9RJgvytpCBKv_ssMKdmw3O_966qVszM1P_XHlSqeAvi3GOp6L-xHnb2pjr7l_8PUKqd_x073qOHa_0btVrAT-wv6h4yXFSM93JEGjX6RYcqTcxbvnsHyJpvmsB_OlU8rrvniA64s09c7l7PVfwXSvmEtpvUU2np-2vidCdmzqpx3AzRhSwHPd8WIhbfjZpfrVhR1cHes8VAtPLwifWH6YGBxxV5BnZ9DTQ_k4eMNjhJdhOTUqT9bYnGruKyrvGVui2FkDbKz3Ommy3InRf4hYDUB4ks798ZLhdpsN3j29vqwPNF2E-WdFwslYBRI6_wTmKCiDH1wO_n0N6CFS7eS1vnL3LQIYoAr5u-0b9c9x997oMw4pkbLfNa4f-ECm5fVWB5G6y-tIIvdO3gZ8TveiwPYqOyVQfXtOM2PF-604qOex7Uvc6MZOviiDHHFw1gydJCZf_eUYeremCe1_fb0B_nl=w640-h358-no)
+
+
+
+
+
+
+**Nguồn :** [onGame](http://ongame.in/)
