@@ -1,0 +1,18 @@
+Afterpulse đến từ Hàn Quốc đã được ra mắt trên cổng App Store của hai nước là Australia và Singapore. Hiện tại game mobile này đã được cho tải miễn phí lên kho ứng dụng iOS, bên dạnh đó Afterpulse cũng đã được ra mắt trên Apple TV. Afterpulse được phát triển bởi Digital Legends Entertainment, Gamevil là nhà phụ trách về việc phân phối những tựa game bắn súng góc nhìn thứ ba nhiều người chơi. Bối cảnh trong game bắt đầu từ một trận cuồng phong ập đến, lúc này mọi thông tin liên lạc internet đều bị xoáy vào một thế giới khác, nơi đó chỉ có bóng tối và nỗi sợ hãi.
+
+![](https://lh3.googleusercontent.com/PHzYGjMa9T8kG5khIJzLpLL1wFBXfZWP3VQiyChdDINNk13cRYSY3an0ONrIsrOT2T3ioZbxrVv9k2Y-ISR874QZgW1MzC1jSuo9YaAh_WwSdwl4jbqI0KvpZ3Mgq99sNy98rwbjXcU416eRUQXXcNNq-yyxmACy6MaNjj0woDNSpmeBK7zVD1HybtuBqMxkVpKTgN2rUBEybV_Opih7N1aXACD34BuzAMh37jqWW3B6rDvILUhzzrgQyZeXYuia2OyX4VNWzBfvfO_tPG0Yli_DWrcWkWT_Qv0GIQSSyltpEm9NiQZz5nLgUXyGhP7cQ9lsp2wTCSoJxZaLB93UWaGq2_X9W65lNiucyGVOd6YRe7i2GpAcRXkKVmj3PwRx7W_hcVCLP-hBGykYR1g4NyDrnUGFmFsbUhkS99h2OcPeyJttjasAguw58cTz2LMvl6zDFOvCOASLN3z12Pl4bg-tqInFbGO4BrsUk3RsoJnPQ9w8p2V5rPuJ2nOY3ZCqPJFQE8SRw7QFEtV7zmiIlFatMhRCeNhtP4BKHaf_tj1VmEGN158div3u8BYWHfhT5V2F=w1140-h641-no)
+
+Để có được quyền lực chính trị trong một thế giới mới, thủ lĩnh các nơi đều thay nhau tự thành lập cho mình những thế lực vũ trang độc lập. Đại chiến thế giới bắt đầu, trật tự của một thế giới hoàn toàn khác cũng từ đó mở ra, chính bạn là người quyết định muốn làm sứ giả hòa bình hoặc người gây ra các cuộc bạo loạn. 
+
+![](https://lh3.googleusercontent.com/0xCj9CBftaiLdmCoeJADdvaMGAfskfxy23aGjRsRHpf7Gn2nPCoT8O5BfAac1WTXNVSdpByTrIkq8qtARoBS1cO2DiC8LiX4_cpduRTXWazANyT8cWViyJ7G1fiEhrKmmZlI7xFgVRPO-jSvzSvvkVwwCjqKjcLaP2uEpRwspXf14v_NdbnLtKbG8uN8dS-hW2PN2j0eglPMfmVhvkY_Kk_HAgctcoGI6fRtn4MyrrfGVEi1zfTfy9FmH0X32ZA9wXi9slxrELdT4x1gXTzFHcCRujfi6MHpn-44yqSZ2BXE7NcDhRNBr7--upwPx5PQCUwXnTCJ0t4Gp9byGSnL9WgL0PqmU5rfdySTb1naYajdCcUZZIb0LvN5_20wH_DIGEuXmk93uE8Xf4ueyTuudeJi61Fkmjbb20YwDosib2J_VMcJC4yb5IRxbhYk4eJPjk5Mx9MZ_GN4Q3B5szPlr_zWZxoJPsubDI357yemYfe8DAFFUj4K6dHKzyDwjSJI1IsOToiX_BlRa7ya0Aqr-DCSosKlX74y_FSLPRhHhPNZ7lFNQwsPEkNLcuBonNrKUBeF=w855-h641-no)
+
+Afterpulse áp dụng công nghệ đồ họa Metal mới nhất do vậy hình ảnh trong game cũng đã đạt đến mức độ cao nhất. Hơn nữa tạo hình nhân vật trong trò chơi này cũng rất chân thật, có thể mô tả hết được những hành động thực tế của con người trong cuộc sống thực. Vận dụng các hiện tượng thiên nhiên một cách chân thực đã thể hiện hết được sự sinh động của cảnh vật như mưa, gió, âm u, sương mù… thậm chí đến bước chân cũng in đậm lên nền đất. Người chơi có thể cảm nhận được sự tinh tế qua lối đồ họa đầy sắc nét và sống động đó khi trải nghiệm tựa game này. 
+
+![](https://lh3.googleusercontent.com/KfM0JgLUDL1dp3pioz-gh9ZsRQLZvmSeaaYlAxUYpXtlITurTDGygXS8SX-QCld483aM3yk_OK1mYvvBqATqzFE5e13GzAd75_qnQtBeDYJGCcyiuZkpebUf1a1ngLktn2mE-XyRhAcpak_sRh0chjJbK3OT4Pa94M15cjr0glS07iYL3RDVbKUMdp7a6ktiTfFvOsqb6cgzAx3jNgkKyu2Q2ajqRpvmN71RF5XxgONwveO3kobBWf0cdUss2f4bunynHrZPxNUDVAnHswVSlbhoyxG4x3c6o_3VM199h78HzTBKNoO3QY7_DbZkBt3hJanC2GIMKic1j9RloBVb0cdab2rT1HkjWa7Ts99sHfeDEGQMxXXX1tycWkv4BlpDB_zHKSgi0-Ivqlt5UE_5bT2FSfTlPRf3R5PGpCrGW62fuSOZyXMahfYGr2jaXq3N9WT_9lcbDobmdil83ql1awcj4nKU8zmXY1E5NSAtrSxI2vK3BHn4-wdZC19zDnuJlnRXs-8oZ0NzzNQrYC8nnRgvZlo3j08dI8O9Y3s8j2raJ_c1V5-6e4cqoFH9lFPAcWsx=w600-h338-no)
+
+Là một tựa game bắn súng góc nhìn thứ ba nhiều người chơi, thao tác trong Afterpulse có tính tự do rất cao, game thủ có thể cảm nhận được hết cảm giác chiến đấu đã tay nhất có thể trong cuộc chiến nhiều người chơi. Đồng thời có thể tự do di chuyển và thao tác cũng là một trong điều đem đến cho người chơi sự thỏa mãn. 
+
+
+
+
+Nguồn : [http://ongame.in/](http://ongame.in/)
