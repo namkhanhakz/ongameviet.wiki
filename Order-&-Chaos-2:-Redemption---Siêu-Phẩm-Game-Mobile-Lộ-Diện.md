@@ -1,0 +1,23 @@
+**Order & Chaos** là một tựa game mobile nổi tiếng của nhà sản xuất game cực kỳ nổi tiếng Gameloft. Đây cũng là game mobile MOBA xuất hiện tương đối sớm trên nền tảng di động, nhưng cho đến nay đã vài năm trôi qua vẫn chưa có thêm tác phẩm mới nào ra đời. Cách đây không lâu, Gameloft đã chính thức cho ra mắt siêu phẩm Order & Chaos 2: Redemption. Đồ họa trong Order & Chaos 2: Redemption được xây dựng dựa trên nền tảng công nghệ đồ họa 3D. Đây là một kiệt tác MMORPG mới lạ của Gameloft, chất lượng đồ họa chính là yếu tố làm nên sự thành công của tựa game này. Nhớ đến năm ấy khi thị trường game mobile trong nước đang trong giai đoạn bắt đầu thì sự xuất hiện của Order & Chaos đã đem đến cho người chơi những cảm xúc mới mẻ.
+
+![](https://lh3.googleusercontent.com/cMFllgO9KfZ3W8tod5GKS3wl3mm9CaS962NWEUpei3qbyZq_alDBJ8IM0ziIU7fkPzqJXuIPs__a8mF0o2OrZGjA9KYSFYX9dmqk3m5lepxON95NgRhvevBMIFnSKwFF1gxGWz_uemw-H6Xqn6lHTNqEpesnCCRtarpDqZy2RfO8sRADVCGRoOtZFmInyZ88T4ufNQh6B-bMLU8Vd72DNatJ5QrmP2Pop_6zxIQzmCEWA46DZx2Rk9JAhHHwnKar1bVIE_pX5VZGIlNRC5F_i0Z0IAcNK-htTd6twvE7Jt-vLpTo-CdBXbctZbw6vx2_3HlNltC9oK7cUFyIi6p1q6Uw2DKUs08zwB0doxPAMBw-HOSojVmIwFWtjVvB6T6cbSpyzkXHTKA3HHb8TbvvPyaS5frOz4t_bs7WFFdNLXwe2P3Tq9_pZbSG2N3vQwahnk8txNZQKkTwRzwPFjbEK45pWSB4eflTUj25XSuLNU5Ta708TvtJsEBQ4mOXoao4sbl-r8tC8QVNAm_bjk6y1qvp0nhyZb70oVIWd7ZM4VocXgichjFGg26vXypJI5flg0CW=w1062-h597-no)
+
+Mảnh đất rộng lớn trong Order & Chaos thực sự là một thử thách cực kỳ hấp dẫn dành cho các game thủ ưa thích khám phá. Không có những nút sự kiện phức tạp rối mắt, nhằm làm tinh gọn giao diện game nên NSX đã sử dụng kiểu menu dạng kéo thả, người chơi dù có chơi game trong thời gian dài cũng sẽ không còn cảm thấy mệt mỏi.
+
+![](https://lh3.googleusercontent.com/oZXt1w8GkIpILTi_C1mBoAPPWx11B3A6ibcPGYzlVzj7YI9LXZsmI7CaoT-mUlcyPxgsxmOA2L2-28IDKKifIgSFA16oZ1FBZNn_OFHt13pTNbm_eIIzPmFFs7FdppTY3Z1aCzSfO7lQi3lF4ouAbp25PGMJna6vZ6YlJ-j0xcVzBpjD53qLr_zteYovzGw86P5qgxXa1JwCXRqYabH-Ed1K4_iWjNW-vV5t3sKCJ9hF1rEprRVMQp4U4kiz8Wl4RqzPIqQ36Xgw1LeQ4heMHCoxItrPVyHw_xajN5EkqTAT211DEXSTXSK7CPF0PsD98RY4U3U_5EVt-zG68SgURvMjtWNqYAbkYtLn6Jw7xkT6PzWhoVUzSIBwjAylp7wnLg6GwLYppXaeRfqJcYaVoORmlMmyt_ixKwbYA_rRRu1JCKqQIxxN000XLGGS2sXH5WTC_plEq_p7iO_PS8DeEeVeV7xQPx6yG6Spgg4F1jXb0LGCAJ-JipI4e3Qcbao3W_9DSkYyiihj9cP7LKZf3f5Kz-LVcRURt_sKyHDNSR38j8HQmSVD6s3BGwdOaIJkqfDY=w640-h360-no)
+
+Với vai trò là một sản phẩm game mobile thiên về MMORPG, việc trải nghiệm các thao tác trên game vô cùng quan trọng. Kiểu thao tác trong Order & Chaos 2: Redemption cũng tương đối giống với các game cùng thể loại. Bên dưới góc trái là thanh điều khiển di chuyển, góc phải là công kích và các nút kỹ năng. Về tổng thể thao tác vô cùng nhanh gọn và giao diện thao tác đơn giản khiến cho người chơi cảm thấy vô cùng sảng khoái.
+
+![](https://lh3.googleusercontent.com/c2NDZyEO96ruzIKCcag9xOypXUtBrmIK73uHdkyteKi4eILWMG7aTkPmFLAffQ86pDExLHp3zrj1r8SLIc-OEVMgLts3f94Ql1jTJqmULZ4TkkA5hsU_F2ptlhu5b3fuN5qUhqSrmAzhiu2TGE12oFovfo-qch67ROdIsh6cQqmeqcaSs119CTNwo3CYYy7EIy19IAI6Y4gJ9sCDXuNIwPkhqeNX1MlJ8qD74yG33c08FHTMWREjyU9sN72cw_ubehWpF0aPfjpe4zSBlYdPQea5mRL9l__tNwqCv8RPKadc6HhZzWsP3S-RrL5XZ6LruKiRO66b_2ERCxktMIRBw0YVuYlALZ7eQya3GslNpItuYnsWYAFktA3G-Jh69qQ_Jbk2MRMAu81X7yLIT_qgBa1EoKFsfi42JMH3MuFkr0C5E3NT0sOYO5dRNakBXGzai-OAznPxGGOv6J-bq3Pz6DFrE_Su0TQ3gfKSs1yDm64F1QHX7NgQJJi592S-jzrDSCHlYXudIFJIn1mUH8-qM46b5Zi1_cPFd89VJ5JsclAexqw-p3lVfM16qsYJDRBL2_pO=w551-h310-no)
+
+Để mà nói điểm đặc sắc hấp dẫn nhất cuả Order & Chaos chính là ở hai từ "Tự Do". Thậm chí đến cả việc tự động tìm đường cũng không có, tất cả đều do người chơi tự mình khám phá từ từ trải nghiệm game. Ngoài ra trong hệ thống nghề càng phong phú đa dạng hơn, 5 chủng tộc với nhiều nghề khác nhau đủ để cho người chơi thỏa sức khám phá.
+
+![](https://lh3.googleusercontent.com/0Grd05m3m8SByJ1jSeG-zkXY5ohtfTnLjCX28EOQGuNEaXTI4SP1YlmHRsjIJRSj1CnuVCxVlckzzCPJzsXUgfqIrCc1eoG5sm3QOCwGXIZlYKLtQnmZWkTVd_i_A1Dp-6ySSVn9Bo_OdcdaynHUq0ytLxFUUoRfQHAe-WLAniLrKyKmJMCKLS0c_ZdfVJPmBxkcm8_RK60cTBG1QfcmnmBAMq2Ca9ub1fsGkuXHNwxM_CwaKGOxAsxcbbJzk0tkU3B1iOOcl3J0CKOvnXpobSoSXPB6uPjIhmaJMFELgqW3T05KnbKqCt9BNmxS6NVFGm9YBRUSr0pUocyOq2QAvqjeKKSqggV6QaHT7NBAT_UlrVVw5ZFpJbD-NEj521enLsaQN65f08iUueYrtwhDac1y8SJ9Xq1NZ9zb6EAWHCclEVOrcAYQLC6DaraRCoKGDJ_eVYC5TtI-4w7VybYjBBZGAd-oOMKnU-TQALdbXVzGaLn8dlUsQeRsUnuuCai7tiEK_xFC15zdOvpCzEhLXWpxaqbE56uSyyNG_NL5hD43jww1mN6LK5WaIz0JTcWtHMNS=w640-h360-no)
+
+Được mệnh danh là kiệt tác game mobile MMORPG, cách chơi của Order & Chaos 2: Redemption không ngừng hoàn thiện gần như một game Client, về chất lượng thì không hề kém cỏi chút nào. Những game mobile 3D có tuổi thọ chỉ vài ba tháng tuyệt đối không thể nào so sánh được. 
+
+
+
+
+
+**Nguồn :** [http://ongame.in/](http://ongame.in/)
